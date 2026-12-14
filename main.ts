@@ -48,4 +48,6 @@ if (process.exitCode !== 1) {
   const sha = createHash('sha256').update(readFileSync(join(outDir, 'game', 'index.html'))).digest('hex');
   console.log(`ABYSSAL RIG build ok: game/ ${g.files} files, ${g.bytes} bytes; screenshots/ ${s.files} files, ${s.bytes} bytes; dossier written.`);
   console.log(`game/index.html sha256: ${sha}`);
+  console.log('entry: ABYSSAL RIG — brighter lure, richer fish, predator follows the light');
+  console.log(`dossier: ${join(outDir, 'dossier.json')}`);
 }
